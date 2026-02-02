@@ -1,3 +1,5 @@
+![logo-placeholder](https://raw.githubusercontent.com/aflacake/zolvaxia-tcg/ec7741d346e0174f75c273118b63146b6ba5a1ed/assets/logo-placeholder.png)
+
 # Zolvaxia TCG — Official Website
 Zolvaxia is an original Trading Card Game (TCG where strategy is defined by lore, hierarchy, and visual identity.
 This repository contains the source code for the official Zolvaxia TCG website, including landing pages, gameplay rules, and future tournament information.
