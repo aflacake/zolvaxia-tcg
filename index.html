@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=Oxanium:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <title>Zolvaxia TCG</title>
+
+  <!-- CSS akan ditambahkan di tahap berikutnya -->
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- index.html -->
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header id="site-header">
+    <nav class="nav-container">
+	  <button class="nav-toggle" aria-label="Open menu">
+        ☰
+      </button>
+	
+      <div class="nav-logo">
+        <!-- LOGO IMAGE -->
+        <!-- TODO: ganti dengan logo Zolvaxia -->
+        <img src="assets/logo-placeholder.png" alt="Zolvaxia Logo" />
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="play/play.html">Play</a></li>
+        <li><a href="#tournament">Tournament</a></li>
+        <li><a href="#lore">Story</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <!-- LINK DOWNLOAD RULEBOOK -->
+        <a href="#" class="btn-primary">Download Guide</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+
+    <!-- ===== HERO / OPENING LAW ===== -->
+    <section id="hero">
+      <div class="hero-grid">
+    
+        <!-- LEFT: TEXT LAW -->
+        <div class="hero-text">
+          <h1 class="title-main">Welcome to Zolvaxia</h1>
+
+          <p class="subtitle">
+            A trading card game where lore defines power and hierarchy cannot be broken.
+          </p>
+
+          <section id="hierarchy">
+            <h2 class="section-title">The Zolvaxian Hierarchy</h2>
+
+            <div class="card-type-gallery">
+
+            <!-- HUMAN -->
+            <div class="card-type-block human">
+                <img
+                src="assets/cards/human-card.png"
+                alt="Human Card"
+              />
+              <h3>Human</h3>
+              <p>Rare. Lore-driven. Commanders of the field.</p>
+            </div>
+
+            <!-- INSECT -->
+            <div class="card-type-block insect">
+              <img
+                src="assets/cards/insect-card.png"
+                alt="Insect Card"
+              />
+              <h3>Insect</h3>
+              <p>Symbolic. Tactical. Breaks brute force with lore.</p>
+            </div>
+
+            <!-- ANIMAL -->
+            <div class="card-type-block animal">
+              <img
+                src="assets/cards/comingsoon.png"
+                alt="Animal Card"
+              />
+              <h3>Animal</h3>
+              <p>Strong stats. Bound by hierarchy.</p>
+            </div>
+
+          </div>
+        </section>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn-primary">Learn the World</a>
+            <a href="#play" class="btn-secondary">Read the Rules</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: CARD VISUAL -->
+        <div class="hero-card-showcase">
+          <!-- MAIN CARD -->
+          <img
+            src="assets/cards/main-card-placeholder.png"
+            alt="Zolvaxia Main Card"
+            class="card-main"
+          />
+
+          <!-- ALTERNATE ARTS -->
+          <div class="card-alternate">
+            <!-- TODO: ganti dengan alternate art -->
+            <img src="assets/cards/alt-1.png" alt="Alternate Art 1" />
+            <img src="assets/cards/alt-2.png" alt="Alternate Art 2" />
+            <img src="assets/cards/alt-3.png" alt="Alternate Art 3" />
+          </div>
+
+          <!-- HD ICONS -->
+          <div class="card-icons">
+            <!-- TODO: ikon HD (rarity, type, lore) -->
+            <img src="assets/icons/icon-human.png" alt="Human Type" />
+            <img src="assets/icons/icon-lore.png" alt="Lore Active" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== LORE SYNC ===== -->
+    <section id="lore">
+      <h2 class="section-title">Lore Sync</h2>
+
+      <p class="section-text">
+        Lore is not flavor. It is a trigger.
+      </p>
+
+      <div class="lore-visual-grid">
+		<img src="assets/cards/abdullah.png" alt="Abdullah Card" />
+		<span class="lore-plus">+</span>
+		<img src="assets/cards/ladybug.png" alt="Ladybug Card" />
+		<span class="lore-result">Lore Effect Activated</span>
+	</div>
+    </section>
+
+    <!-- ===== PLAY / RULES ===== -->
+    <section id="play">
+      <h2 class="section-title">
+        Duel Format
+      </h2>
+
+      <ul class="rule-list">
+        <li>1 vs 1 player battle</li>
+        <li>40-card deck (max 3 copies per card)</li>
+        <li>Starting hand: 5 cards</li>
+        <li>Z-Prize: 5 cards</li>
+      </ul>
+    </section>
+
+    <!-- ===== TURN STRUCTURE ===== -->
+    <section id="turns">
+      <h2 class="section-title">
+        Turn Phases
+      </h2>
+
+      <ol class="turn-list">
+        <li>Draw</li>
+        <li>Lore Sync</li>
+        <li>Deploy</li>
+        <li>Action</li>
+        <li>Challenge</li>
+        <li>End — say “Zolvaxia ends”</li>
+      </ol>
+    </section>
+
+    <!-- ===== WIN CONDITIONS ===== -->
+    <section id="win">
+      <h2 class="section-title">
+        Win Conditions
+      </h2>
+
+      <ul class="rule-list">
+        <li>Collect all 5 Z-Prize cards</li>
+        <li>Opponent has no Active or Bench cards</li>
+        <li>Opponent cannot draw a card</li>
+      </ul>
+    </section>
+
+    <!-- ===== TOURNAMENT ===== -->
+    <section id="tournament">
+      <h2 class="section-title">
+        Tournament
+      </h2>
+
+      <p class="section-text">
+        <!-- TODO: info turnamen offline -->
+        Zolvaxia tournaments are held offline with official formats and rules.
+      </p>
+    </section>
+
+    <!-- ===== NEWS ===== -->
+	<section id="news">
+	  <h2 class="section-title">News & Updates</h2>
+
+	  <!-- TEASER UPDATE -->
+	  <div class="news-list">
+		<article class="news-item">
+		<h3>Latest Update</h3>
+		<p>New cards and tournament rules are being prepared.</p>
+		</article>
+	  </div>
+
+	  <!-- CARD PREVIEW AUTO SCROLL -->
+	  <div class="card-preview-wrapper">
+		<div class="card-preview-track">
+		<img src="assets/cards/preview-1.png" alt="Card Preview 1">
+		<img src="assets/cards/preview-2.png" alt="Card Preview 2">
+		<img src="assets/cards/preview-3.png" alt="Card Preview 3">
+		<!-- duplikasi untuk looping halus -->
+		<img src="assets/cards/preview-1.png" alt="">
+		<img src="assets/cards/preview-2.png" alt="">
+		<img src="assets/cards/preview-3.png" alt="">
+		</div>
+	  </div>
+
+	  <!-- CTA -->
+	  <div class="news-cta">
+		<a href="news.html" class="btn-primary">View All News</a>
+	  </div>
+	</section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="site-footer">
+    <p>
+      © Zolvaxia TCG<br />
+      <!-- TODO: link sosial / kontak -->
+    </p>
+  </footer>
+
+  <!-- JS akan ditambahkan di tahap berikutnya -->
+  <script src="base.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- GOOGLE FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=Oxanium:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <title>Zolvaxia TCG — How to Play</title>
+
+  <!-- BASE & PAGE STYLE -->
+  <link rel="stylesheet" href="../base.css" />
+  <link rel="stylesheet" href="play.css" />
+</head>
+<body>
+
+<!-- play.html -->
+
+<!-- ================= HEADER (REUSE FROM INDEX) ================= -->
+<header id="site-header">
+  <nav class="nav-container">
+
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+
+    <div class="nav-logo">
+      <img src="../assets/logo-placeholder.png" alt="Zolvaxia Logo" />
+      <!-- TODO: ganti logo final -->
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="play/play.html" class="active">Play</a></li>
+      <li><a href="../index.html#tournament">Tournament</a></li>
+      <li><a href="../index.html#lore">Story</a></li>
+      <li><a href="../index.html#news">News</a></li>
+      <li><a href="../index.html#about">About</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="#" class="btn-primary">
+        Download Rulebook
+        <!-- TODO: link PDF -->
+      </a>
+    </div>
+
+  </nav>
+</header>
+
+<!-- ================= MAIN ================= -->
+<main id="play-page">
+
+  <!-- ===== PLAY HERO ===== -->
+  <section id="play-hero">
+    <div class="play-hero-text">
+      <h1 class="title-main">How to Play Zolvaxia</h1>
+      <p class="subtitle">
+        Strategy is not about power. It is about hierarchy.
+      </p>
+    </div>
+
+    <div class="play-hero-visual">
+      <img src="../assets/cards/play-hero-card.png" alt="Play Hero Card">
+      <!-- TODO: ganti artwork utama -->
+    </div>
+  </section>
+
+  <!-- ===== CORE FORMAT ===== -->
+  <section id="play-format">
+    <h2 class="section-title">Duel Format</h2>
+
+    <ul class="rule-list">
+      <li>1 vs 1 Duel</li>
+      <li>40-card deck (max 3 copies)</li>
+      <li>Starting hand: 5 cards</li>
+      <li>Z-Prize: 5 cards</li>
+    </ul>
+
+    <div class="rule-visual">
+      <img src="../assets/cards/deck-example.png" alt="Deck Example">
+      <!-- TODO: image deck layout -->
+    </div>
+  </section>
+
+  <!-- ===== TURN PHASES ===== -->
+  <section id="play-turns">
+    <h2 class="section-title">Turn Phases</h2>
+
+    <ol class="turn-list">
+      <li>Draw</li>
+      <li>Lore Sync</li>
+      <li>Deploy</li>
+      <li>Action</li>
+      <li>Challenge</li>
+      <li>End — say “Zolvaxia ends”</li>
+    </ol>
+
+    <div class="turn-visual">
+      <img src="../assets/cards/turn-example.png" alt="Turn Example">
+      <!-- TODO: visual urutan turn -->
+    </div>
+  </section>
+
+  <!-- ===== WIN CONDITIONS ===== -->
+  <section id="play-win">
+    <h2 class="section-title">Win Conditions</h2>
+
+    <ul class="rule-list">
+      <li>Collect all 5 Z-Prize cards</li>
+      <li>Opponent has no Active or Bench cards</li>
+      <li>Opponent cannot draw a card</li>
+    </ul>
+
+    <div class="win-visual">
+      <img src="../assets/cards/win-condition.png" alt="Win Condition">
+      <!-- TODO: visual kondisi menang -->
+    </div>
+  </section>
+
+  <!-- ===== VISUAL CARD EXAMPLES ===== -->
+  <section id="play-examples">
+    <h2 class="section-title">Gameplay Examples</h2>
+
+    <div class="card-preview-wrapper">
+      <div class="card-preview-track">
+        <img src="../assets/cards/example-1.png" alt="">
+        <img src="../assets/cards/example-2.png" alt="">
+        <img src="../assets/cards/example-3.png" alt="">
+        <!-- duplikasi untuk auto-loop -->
+        <img src="../assets/cards/example-1.png" alt="">
+        <img src="../assets/cards/example-2.png" alt="">
+        <img src="../assets/cards/example-3.png" alt="">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER (REUSE) ================= -->
+<footer id="site-footer">
+  <p>© Zolvaxia TCG</p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="../base.js"></script>
+<script src="play.js"></script>
+
+</body>
+</html>

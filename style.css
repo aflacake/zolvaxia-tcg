@@ -1,0 +1,295 @@
+/* style.css */
+
+/* =====================
+   GLOBAL ELEMENTS
+===================== */
+
+section {
+  padding: 3rem 1.5rem;
+}
+
+.section-title {
+  color: var(--color-subtitle);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-family: 'Exo 2', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.section-text {
+  max-width: 680px;
+}
+
+/* =====================
+   HERO
+===================== */
+#hero {
+  text-align: center;
+  padding-bottom: 3rem;
+  padding-top: 4rem;
+  position: relative;
+
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(255,255,255,0.08),
+      rgba(7,94,108,0.85)
+    ),
+    url("assets/bg/school-bg.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.title-main {
+  color: var(--color-title);
+  margin-bottom: 1rem;
+  font-family: 'Exo 2', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  font-weight: 300;
+}
+
+.hierarchy-law {
+  margin: 1.5rem auto;
+  font-weight: bold;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* =====================
+   CARD TYPES
+===================== */
+.card-types {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.card-type {
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 1.2rem;
+  border-radius: 10px;
+}
+
+.card-type-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card-type-block img {
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto 0.75rem;
+  display: block;
+}
+
+.hero-card-showcase {
+  margin-top: 3rem;
+}
+
+.card-main {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  display: block;
+}
+
+.card-alternate {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.card-alternate img {
+  width: 64px;
+  opacity: 0.75;
+}
+
+.card-icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.card-icons img {
+  width: 28px;
+  opacity: 0.85;
+}
+
+.card-preview-wrapper {
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+.card-preview-track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+}
+
+.card-preview-track img {
+  width: 140px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+/* =====================
+   LORE GRID
+===================== */
+.lore-visual-grid {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.lore-visual-grid img {
+  width: 140px;
+}
+
+.lore-plus {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-subtitle);
+}
+
+.lore-result {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* =====================
+   RULE LISTS
+===================== */
+.rule-list,
+.turn-list {
+  max-width: 600px;
+  padding-left: 1.2rem;
+}
+
+.section-text,
+.rule-list,
+.turn-list,
+.news-item {
+  font-weight: 400;
+  letter-spacing: 0.2px;
+}
+
+/* =====================
+   NEWS
+===================== */
+.news-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.news-item {
+  padding: 1rem;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+#site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* =====================
+   DESKTOP BREAKPOINT
+===================== */
+@media (min-width: 1024px) {
+
+  #hero {
+    text-align: left;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero-text {
+    padding-right: 2rem;
+  }
+
+  .hero-card-showcase {
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .title-main {
+    font-size: 3rem;
+  }
+
+  .subtitle {
+    margin-left: 0;
+  }
+
+  .hero-actions {
+    justify-content: flex-start;
+  }
+  
+  .card-type-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 560px;
+  }
+
+  .card-type-block img {
+    max-width: 160px;
+  }
+  
+  .lore-visual-grid img {
+    width: 180px;
+  }
+
+  .lore-plus {
+    font-size: 4rem;
+  }
+  
+  #news {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .news-list {
+    max-width: 600px;
+  }
+}
