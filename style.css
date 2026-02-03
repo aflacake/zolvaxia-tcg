@@ -8,15 +8,6 @@ section {
   padding: 3rem 1.5rem;
 }
 
-.section-title {
-  color: var(--color-subtitle);
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-}
-
 .section-text {
   max-width: 680px;
 }
@@ -45,15 +36,6 @@ section {
 .container {
   max-width: 1200px;
   margin: 0 auto;
-}
-
-
-.title-main {
-  color: var(--color-title);
-  margin-bottom: 1rem;
-  font-family: 'Exo 2', sans-serif;
-  font-weight: 800;
-  letter-spacing: 0.5px;
 }
 
 .subtitle {
@@ -215,16 +197,6 @@ section {
 }
 
 /* =====================
-   FOOTER
-===================== */
-#site-footer {
-  text-align: center;
-  padding: 2rem 1rem;
-  font-size: 0.85rem;
-  opacity: 0.8;
-}
-
-/* =====================
    DESKTOP BREAKPOINT
 ===================== */
 @media (min-width: 1024px) {
@@ -253,10 +225,6 @@ section {
     display: flex;
     flex-direction: column;
     align-items: center;
-  }
-
-  .title-main {
-    font-size: 3rem;
   }
 
   .subtitle {

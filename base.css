@@ -85,6 +85,45 @@ a {
 }
 
 /* =====================
+   GLOBAL HEADING SYSTEM
+===================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Exo 2', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.25;
+  margin-bottom: 0.75em;
+}
+
+/* Primary title (hero / page title) */
+h1 {
+  color: var(--color-title);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+}
+
+/* Section titles */
+h2 {
+  color: var(--color-subtitle);
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+}
+
+/* Sub-sections */
+h3 {
+  color: var(--color-text);
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+/* Minor hierarchy */
+h4, h5, h6 {
+  color: var(--color-text);
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+/* =====================
    BUTTONS
 ===================== */
 .btn-primary {
@@ -106,6 +145,16 @@ a {
 .btn-secondary {
   font-weight: 500;
   letter-spacing: 0.3px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+#site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+  opacity: 0.8;
 }
 
 /* =====================
